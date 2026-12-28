@@ -1,6 +1,6 @@
 {
   "name": "@modernized/osmd-audio-player",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "OSMD audio player (fork of osmd-audio-player with modernized build system)",
   "type": "module",
   "main": "dist/index.js",
