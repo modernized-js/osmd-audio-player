@@ -1,12 +1,12 @@
-import { InstrumentPlayer, PlaybackInstrument } from "./InstrumentPlayer";
+import { InstrumentPlayer, PlaybackInstrument } from "./InstrumentPlayer.js";
 import {
   NotePlaybackStyle,
   NotePlaybackInstruction,
   ArticulationStyle,
-} from "./NotePlaybackOptions";
-import { midiInstruments } from "../midi/midiInstruments";
+} from "./NotePlaybackOptions.js";
+import { midiInstruments } from "../midi/midiInstruments.js";
 import { IAudioContext } from "standardized-audio-context";
-import supportedSoundfontInstruments from "./musyngkiteInstruments";
+import supportedSoundfontInstruments from "./musyngkiteInstruments.js";
 import * as Soundfont from "soundfont-player";
 
 export class SoundfontPlayer implements InstrumentPlayer {
