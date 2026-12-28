@@ -1,4 +1,4 @@
-import { NotePlaybackInstruction } from "./NotePlaybackOptions";
+import { NotePlaybackInstruction } from "./NotePlaybackOptions.js";
 import { IAudioContext } from "standardized-audio-context";
 
 export interface PlaybackInstrument {

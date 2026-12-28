@@ -1,5 +1,5 @@
 import { describe, test, expect, vi } from "vitest";
-import { EventEmitter } from "./EventEmitter";
+import { EventEmitter } from "./EventEmitter.js";
 
 describe("EventEmitter", () => {
   test("Single subscriber", () => {

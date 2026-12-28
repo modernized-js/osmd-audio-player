@@ -1,5 +1,5 @@
 import { Note } from "opensheetmusicdisplay";
-import { ArticulationStyle } from "../players/NotePlaybackOptions";
+import { ArticulationStyle } from "../players/NotePlaybackOptions.js";
 
 export function getNoteArticulationStyle(note: Note): ArticulationStyle {
   if (note.ParentVoiceEntry.isStaccato()) {

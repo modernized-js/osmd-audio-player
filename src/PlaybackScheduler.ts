@@ -1,4 +1,4 @@
-import StepQueue from "./internals/StepQueue";
+import StepQueue from "./internals/StepQueue.js";
 import { Note, VoiceEntry } from "opensheetmusicdisplay";
 import { IAudioContext } from "standardized-audio-context";
 

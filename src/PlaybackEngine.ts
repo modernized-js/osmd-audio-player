@@ -1,4 +1,4 @@
-import PlaybackScheduler from "./PlaybackScheduler";
+import PlaybackScheduler from "./PlaybackScheduler.js";
 import {
   Cursor,
   OpenSheetMusicDisplay,
@@ -7,11 +7,15 @@ import {
   Instrument,
   Voice,
 } from "opensheetmusicdisplay";
-import { SoundfontPlayer } from "./players/SoundfontPlayer";
-import { InstrumentPlayer, PlaybackInstrument } from "./players/InstrumentPlayer";
-import { NotePlaybackInstruction } from "./players/NotePlaybackOptions";
-import { getNoteDuration, getNoteVolume, getNoteArticulationStyle } from "./internals/noteHelpers";
-import { EventEmitter } from "./internals/EventEmitter";
+import { SoundfontPlayer } from "./players/SoundfontPlayer.js";
+import { InstrumentPlayer, PlaybackInstrument } from "./players/InstrumentPlayer.js";
+import { NotePlaybackInstruction } from "./players/NotePlaybackOptions.js";
+import {
+  getNoteDuration,
+  getNoteVolume,
+  getNoteArticulationStyle,
+} from "./internals/noteHelpers.js";
+import { EventEmitter } from "./internals/EventEmitter.js";
 import { AudioContext, IAudioContext } from "standardized-audio-context";
 
 interface VoiceWithMidi extends Voice {

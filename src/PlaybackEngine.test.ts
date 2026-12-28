@@ -1,10 +1,10 @@
 import { describe, test, expect, vi } from "vitest";
-import PlaybackEngine from ".";
+import PlaybackEngine from "./index.js";
 import { OpenSheetMusicDisplay } from "opensheetmusicdisplay";
-import { PlaybackEvent, PlaybackState } from "./PlaybackEngine";
+import { PlaybackEvent, PlaybackState } from "./PlaybackEngine.js";
 import { IAudioContext } from "standardized-audio-context";
 
-vi.mock("./PlaybackScheduler");
+vi.mock("./PlaybackScheduler.js");
 
 describe("PlaybackEngine", () => {
   describe("Events", () => {
